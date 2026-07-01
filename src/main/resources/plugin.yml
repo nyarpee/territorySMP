@@ -1,0 +1,48 @@
+name: TerritoryPlugin
+version: 1.0.0
+main: com.nyarpee.TerritoryPlugin
+api-version: '1.21'
+author: nyarpee
+depend: [ProtocolLib]
+libraries:
+  - org.xerial:sqlite-jdbc:3.46.1.0
+  - org.postgresql:postgresql:42.7.4
+commands:
+  territory:
+    description: Territory command
+    usage: /territory
+  team:
+    description: Team command
+    usage: /team
+  gold:
+    description: Gold balance command
+    usage: /gold
+  flag:
+    description: Flag command
+    usage: /flag
+  teamchat:
+    description: Team chat command
+    usage: /teamchat
+    aliases: [tc]    
+  badge:
+    description: Badge command
+    usage: /badge
+  market:
+    description: Market command
+    usage: /market
+  shop:
+    description: Open shop
+    usage: /shop
+  tutorial:
+    description: Show or hide tutorial messages
+    usage: /tutorial
+  badges:
+    description: Open player badge equipment menu
+    usage: /badges
+  ranking:
+    description: Show player ranking
+    usage: /ranking
+  randomspawn:
+    description: Teleport to a random safe location
+    usage: /randomspawn
+    aliases: [rs]

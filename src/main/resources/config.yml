@@ -1,0 +1,18 @@
+database:
+  # sqlite or postgresql
+  type: sqlite
+
+  sqlite:
+    file: territory.db
+
+  postgresql:
+    host: localhost
+    port: 5432
+    database: territory
+    username: territory_user
+    password: change_me
+    ssl: false
+
+  migration:
+    import_sqlite_on_start: false
+    source_sqlite_file: territory.db

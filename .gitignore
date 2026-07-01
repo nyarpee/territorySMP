@@ -1,0 +1,53 @@
+# Gradle build output
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / local config
+.env
+*.local
+
+# Minecraft server / test server files
+run/
+server/
+plugins/
+world/
+world_nether/
+world_the_end/
+logs/
+cache/
+banned-ips.json
+banned-players.json
+ops.json
+usercache.json
+whitelist.json
+server.properties
+eula.txt
+
+# Temporary files
+*.tmp
+*.bak
